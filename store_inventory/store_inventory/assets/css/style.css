@@ -1,0 +1,29 @@
+body {
+    background-color: #f4f6f9;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+.app-navbar {
+    background-color: #1f3a5f;
+}
+
+.app-card-header {
+    background-color: #1f3a5f;
+    color: #ffffff;
+}
+
+.app-thead th {
+    background-color: #1f3a5f;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+@media (max-width: 576px) {
+    .table {
+        font-size: 0.85rem;
+    }
+}
